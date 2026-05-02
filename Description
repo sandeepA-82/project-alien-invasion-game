@@ -1,0 +1,21 @@
+# 👾 Alien Invasion
+
+A simple 2D arcade-style shooting game built using Python.  
+Control a spaceship, shoot incoming aliens, and survive as long as possible!
+
+---
+
+## 🎮 Features
+
+- Player-controlled spaceship movement
+- Shooting bullets to destroy aliens
+- Increasing difficulty over time
+- Score tracking system
+- Game over condition when aliens reach the player
+
+---
+
+## 🛠️ Tech Stack
+
+- **Language:** Python
+- **Library:** Pygame
